@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+        <div><h1>Modern Bank App</h1></div>
+        <div><p>Manage your finances with ease</p></div>
+
+
+        <div id="deposited">
+            <label for="deposit">DEPOSIT AMOUNT</label>
+            <input type="number" name="" id="deposit" placeholder="Enter the Amount">
+            <button onclick="depositAmount()">Deposit</button>
+        </div>
+
+
+         <div id="withdrawed">
+            <label for="deposit" >WITHDRAW AMOUNT</label>
+            <input type="number" name="" id="Withdraw" placeholder="Enter the Amount">
+            <button onclick="withdrawAmount()">Withdraw</button>
+        </div>
+
+
+
+         <div class="balance">
+        <div class="balance-label">Current Balance</div>
+        <div class="balance-amount" id="balanceDisplay">₹0.00</div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
